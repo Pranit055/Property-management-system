@@ -1,0 +1,31 @@
+table {
+  width: 70%;
+  border-collapse: collapse;
+  
+}
+
+th, td {
+  border: none;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #12a8f9;
+}
+ 
+tr:nth-child(even) {
+  background-color: #dfe7ea;
+}
+
+tr:hover {
+  background-color: #ddd;
+}
+p{
+text-align: end;
+}
+.date{
+  padding-right: 15%;
+  color: rgb(7, 0, 0);
+}
+
